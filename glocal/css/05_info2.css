@@ -1,0 +1,132 @@
+/* 05_info2.css */
+
+:root {
+    --main-bg: #111324;     
+    --card-bg: #1a1c30;     
+    --accent: #FA693D;      
+    --text-light: #f0f0f0;  
+    --text-muted: #aaaaaa;  
+    --border: #33364f;     
+    --shadow: rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background-color: var(--main-bg);
+}
+
+/* 헤더 */
+.transparent-header.scrolled {
+    background-color: var(--main-bg);
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+/* 레이아웃 */
+section {
+    width: 100%;
+    min-height: 100dvh; 
+    padding-top: 150px; 
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.info-container {
+    width: 100%;
+    max-width: 1200px; 
+    padding: 0 20px;
+    text-align: center;
+}
+
+.subject_box h1 {
+    color: var(--text-light);
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.subject_box p {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+}
+
+/* 컨텐츠 */
+.prevention-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.prevention-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 40px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid var(--accent); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.prevention-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(250, 105, 61, 0.15);
+}
+
+.card-icon {
+    font-size: 32px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.card-title {
+    color: var(--text-light);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.emergency-info {
+    margin-top: 60px;
+    background-color: #0d0e1b; 
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--accent);
+}
+
+.emergency-info h3 {
+    color: var(--text-light);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.contact-item {
+    text-align: center;
+}
+.contact-item span{
+    font-size: 18px;
+    color: var(--accent);
+}
+.contact-item .number {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--accent);
+    margin-bottom: 5px;
+}
+
+.contact-item .label {
+    font-size: 16px;
+    color: var(--text-muted);
+}

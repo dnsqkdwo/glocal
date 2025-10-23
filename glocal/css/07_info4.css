@@ -1,0 +1,64 @@
+/* 07_info4.css  */
+
+:root {
+    --accent: #4CAF50;
+    --accent-hover: #43A047;
+    --border-color: #ddd;
+}
+
+.prevention-card {
+    border-left: none; 
+    position: relative; 
+    padding: 30px 20px 20px 20px; 
+}
+.prevention-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    position: relative;
+}
+
+.prevention-card:hover {
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.2); 
+}
+
+.card-icon {
+    color: var(--accent); 
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.card-title {
+    margin-top: 10px;
+}
+
+.step-number {
+    position: absolute;
+    top: -20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--accent);
+    color: var(--text-light);
+    font-size: 24px;
+    font-weight: bold;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; 
+    border: 3px solid var(--main-bg); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 10; 
+}
+
+.emergency-info {
+    border: 1px solid var(--accent);
+}
+
+.contact-item .number {
+    color: var(--accent);
+}
+.card-description span{
+    color: var(--accent);
+}
